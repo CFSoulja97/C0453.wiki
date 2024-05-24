@@ -1,7 +1,7 @@
 # Wiki Home Page: Student Name ID: 22200604
 [Watch this video on how to create your Wiki Pages] (https://www.youtube.com/watch?v=ivXhbH1eZus)
 ## Course: BSc Cyber Security
-A paragraph of your interests in computing and why you enrolled on your course
+The reason I took the computing is because I've had a keen interest ICT related areas for over half my life, and I want to expand my knowledge even further by investigating the different areas.
 ## CO453 Lesson : Tue 10:30
 ## Course Work Assessment Part A
 1. [App01: Distance Converter]()
